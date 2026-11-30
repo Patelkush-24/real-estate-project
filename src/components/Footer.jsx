@@ -1,17 +1,20 @@
 import { FiMail, FiPhone, FiMapPin } from "react-icons/fi";
+import Logo from "./Logo";
+import InstagramLink from "./InstagramLink";
 
 export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-in">
         <div>
-          <strong>Hearth &amp; Hall</strong>
+          <Logo size={42} />
           <p>Verified listings, honest pricing and a reply to every enquiry within a working day.</p>
+          <InstagramLink variant="pill" />
         </div>
         <ul>
-          <li><FiMail /> Kushp3685@gmail.com</li>
-          <li><FiPhone /> +91 9904983139</li>
-          <li><FiMapPin /> Near shastri ground, vallabh vidhyanagr, Anand, Gujarat, India </li>
+          <li><FiMail /> hello@hearthandhall.example</li>
+          <li><FiPhone /> +91 98765 43210</li>
+          <li><FiMapPin /> 12 Station Road, India</li>
         </ul>
       </div>
       <small>© {new Date().getFullYear()} Hearth &amp; Hall. Demo project.</small>
