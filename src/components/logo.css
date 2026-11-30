@@ -1,0 +1,13 @@
+.logo{display:inline-flex;align-items:center;gap:.65rem;line-height:1}
+.logo-mark{flex:none;overflow:visible;filter:drop-shadow(0 2px 6px rgba(0,0,0,.25))}
+.logo-words{display:grid;gap:.28rem}
+.logo-text{font:500 1.35rem var(--display);letter-spacing:-.015em;color:var(--pine);white-space:nowrap}
+.logo-text b{font-weight:700}
+.logo-text i{font-style:italic;font-weight:500;color:var(--brass);margin:0 .12em}
+.logo-words small{font:600 .56rem var(--body);letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
+.logo.on-dark .logo-text{color:#fff}
+.logo.on-dark .logo-words small{color:#9db8b1}
+.logo .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flicker 2.6s ease-in-out infinite}
+@keyframes flicker{0%,100%{transform:scale(1,1)}30%{transform:scale(.93,1.09)}60%{transform:scale(1.05,.95)}}
+@media (max-width:420px){.logo-words small{display:none}}
+@media (prefers-reduced-motion:reduce){.logo .flame{animation:none}}
