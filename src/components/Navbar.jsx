@@ -1,8 +1,7 @@
 import { useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
-import { FiLogOut, FiMenu, FiX, FiGrid } from "react-icons/fi";
+import { FiHome, FiLogOut, FiMenu, FiX, FiGrid } from "react-icons/fi";
 import { useAuth } from "../AuthContext";
-import Logo from "./Logo";
 import InstagramLink from "./InstagramLink";
 import toast from "react-hot-toast";
 
@@ -22,7 +21,7 @@ export default function Navbar() {
   return (
     <header className="nav">
       <div className="nav-in">
-        <Link to="/" className="brand" onClick={close} aria-label="Hearth & Hall home"><Logo size={38} /></Link>
+        <Link to="/" className="brand" onClick={close}><FiHome /> Hearth &amp; Hall</Link>
         <button className="icon-btn menu" onClick={() => setOpen(!open)} aria-label="Toggle menu">
           {open ? <FiX /> : <FiMenu />}
         </button>
